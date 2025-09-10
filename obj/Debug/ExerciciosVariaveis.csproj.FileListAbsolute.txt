@@ -1,0 +1,7 @@
+C:\Users\2EM\Desktop\exerciciosVariaveis\ExerciciosVariaveis\bin\Debug\ExerciciosVariaveis.exe.config
+C:\Users\2EM\Desktop\exerciciosVariaveis\ExerciciosVariaveis\bin\Debug\ExerciciosVariaveis.exe
+C:\Users\2EM\Desktop\exerciciosVariaveis\ExerciciosVariaveis\bin\Debug\ExerciciosVariaveis.pdb
+C:\Users\2EM\Desktop\exerciciosVariaveis\ExerciciosVariaveis\obj\Debug\ExerciciosVariaveis.csproj.AssemblyReference.cache
+C:\Users\2EM\Desktop\exerciciosVariaveis\ExerciciosVariaveis\obj\Debug\ExerciciosVariaveis.csproj.CoreCompileInputs.cache
+C:\Users\2EM\Desktop\exerciciosVariaveis\ExerciciosVariaveis\obj\Debug\ExerciciosVariaveis.exe
+C:\Users\2EM\Desktop\exerciciosVariaveis\ExerciciosVariaveis\obj\Debug\ExerciciosVariaveis.pdb
